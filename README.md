@@ -52,19 +52,19 @@ The global HR & payroll software market—within which automated new hire state 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo (HR & Payroll Modules)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Odoo (HR & Payroll Modules)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive open-source ERP and HRMS suite (LGPL-3.0) with employee directory, recruitment, onboarding, time off, and payroll localization modules. **Critical limitation**: **no built-in US state new hire reporting transmission**—requires custom module development for state-specific file formats. **Best for**: organizations wanting a full ERP + HR foundation.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Frappe HR](https://github.com/frappe/hrms)** <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source HR and payroll platform (GPL-3.0) with **Employee Lifecycle** covering onboarding, promotions, transfers, and exit interviews. **Payroll & Taxation**: salary structures, income tax slabs, standard payroll, additional salaries, and off-cycle payments. **Critical limitation**: **no dedicated new hire state reporting module**—employee records exist but state transmission workflows are not included. **Best for**: organizations wanting an HRMS foundation; new hire reporting requires custom development.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source HRMS (LGPL-2.1) covering employee directory, attendance, leave, payroll with allowances and deductions, recruitment, and onboarding. **Critical limitation**: **no new hire state reporting module**—onboarding tracks tasks but does not transmit to state agencies. **Best for**: SMBs wanting a complete HRMS foundation; compliance filing requires custom development.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="GitHub_Stars"/></a>  
   Widely adopted open-source HR management system (GPL-3.0) offering personnel information management (PIM), leave, time tracking, recruitment, and performance modules. **Critical limitation**: **no automated US state new hire reporting**—requires custom integration or external payroll provider. **Best for**: SMBs seeking a mature, self-hosted HRIS.
 
-- **[IceHrm](https://github.com/gamonoid/icehrm)** <a href="https://github.com/gamonoid/icehrm/stargazers"><img src="https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white" alt="GitHub stars"/></a>  
+- **[IceHrm](https://github.com/gamonoid/icehrm)** <a href="https://github.com/gamonoid/icehrm/stargazers"><img src="https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source HR management system (GPL-3.0) with employee records, attendance, leave management, expense tracking, and basic payroll. **Critical limitation**: **no state new hire reporting or automated tax filing**. **Best for**: small teams needing lightweight self-hosted employee administration.
 
 - **[HRKit](https://pypi.org/project/hrkit/)** *(PyPI package — no GitHub repository)*  
