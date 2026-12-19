@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[ADP New Hire Reporting](https://www.adp.com/)**  
-
-  **Complete coverage of all 50 states and four territories**—supports new hires, employees moving to another state, and rehires . **Automated daily data pulls** from HR and payroll systems; **pre-transmission error checks** show what to fix in your system of record . **State regulation updates** handled automatically by ADP SmartCompliance . **Real-time visibility** through the SmartCompliance portal . **Best for**: enterprises wanting comprehensive, automated multi-state reporting with error checking before transmission.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  **New hire filing** included alongside W-2, W-4, and 1099 filing—automatically calculates and files payroll taxes with the right federal, state, and local agencies . **Pricing**: starting at **$12 per user per month plus a $35 per month base fee** . **Best for**: companies wanting new hire reporting bundled with payroll, HR, and IT in one unified system.
-
-
-
-- **[Gusto](https://gusto.com/)**  
-
-  **New hire reporting** included in payroll—automatically calculates, files, and pays federal, state, and local taxes in all 50 states . When expanding to a new state, Gusto handles registration and ongoing filings automatically. **Best for**: SMBs and mid-sized businesses wanting hands-off multi-state compliance.
-
-
-
-- **[BambooHR](https://www.bamboohr.com/)**  
-
-  **Onboarding compliance** with built-in **I-9 and E-Verify workflows** powered by Mitratech—submits forms instantly, flags issues early, keeps records secure. New hire reporting included within the onboarding packet and HRIS workflow. **Best for**: SMBs and mid-market companies wanting onboarding bundled with HRIS and compliance.
-
-
-
-- **[Paychex](https://www.paychex.com/)**  
-
-  Payroll and HR services with **tax filing, withholding calculations, and agency communication**—new hire reporting included within payroll service tiers. **Best for**: SMBs and mid-market businesses wanting bundled payroll and compliance.
-
-
-
-- **[OnPay](https://onpay.com/)**  
-
-  Full-service payroll starting at **$49/month + $6 per employee**—**automates federal, state, and local tax filings and payments**; includes W-2s, 1099s, and year-end filings. **Best for**: small businesses wanting transparent pricing with automated tax filing and new hire reporting.
-
-
-
-- **[QuickBooks Payroll](https://quickbooks.intuit.com/payroll/)**  
-
-  Payroll integrated with QuickBooks accounting—**new hire reporting** included with automated tax calculations and filings. **Best for**: businesses already on QuickBooks wanting payroll that syncs with their books.
-
-
-
-- **[Greenshades](https://www.greenshades.com/)**  
-
-  Payroll tax filing with **approval-before-filing control**—nothing leaves your account until you approve. Submits and pays federal and state filings after approval; includes **new hire reporting** within its tax filing workflows. **Best for**: businesses wanting control over when tax money leaves their account, with dedicated support.
-
-
-
-- **[WorkBright](https://workbright.com/)**  
-
-  **Paperless, mobile-first I-9 compliance** for distributed and seasonal workforces—**pre-boarding checklists** track completion per employee and date. **Best for**: high-volume, remote, or seasonal hiring needing fast I-9/E-Verify workflows alongside new hire reporting.
-
-
-
-- **[Zenefits](https://www.zenefits.com/)**  
-
-  HR platform with **payroll processing add-on at $6 PEPM**—new hire reporting included within payroll and HR compliance workflows. **Best for**: businesses wanting HR and payroll with advisory services; verify all fees before committing.
-
-
+| Platform | Key Features & Best For | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[ADP New Hire Reporting](https://www.adp.com/)** | Coverage of all 50 states & 4 territories; automated daily data pulls, pre-transmission error checks, SmartCompliance updates. **Best for:** enterprises wanting automated multi-state reporting. | ~$50–$80/mo base + per-employee fee (RUN Powered by ADP; ~$500/yr for 1-employee setup) | No free tier or self-service free trial; guided product demo & sales consultation only | ~$21.95B annual revenue (~$126B market cap) |
+| **[QuickBooks Payroll](https://quickbooks.intuit.com/payroll/)** | Payroll integrated with QuickBooks accounting; new hire reporting included with automated tax calculations and filings. **Best for:** businesses already on QuickBooks. | $50/mo base + $7/employee/mo (Core plan) | 30-day free trial (or introductory promotional discount) | ~$21.45B annual revenue (Intuit) |
+| **[Paychex](https://paychex.com/)** | Payroll and HR services with tax filing, withholding calculations, agency communication, and new hire reporting. **Best for:** SMBs and mid-market businesses wanting bundled payroll & compliance. | ~$39–$65/mo base + $5–$8/employee/mo | No self-service free trial; guided product demo (occasional promo months on signup) | ~$6.51B annual revenue (~$38.5B market cap) |
+| **[Rippling](https://rippling.com/)** | New hire filing alongside W-2, W-4, and 1099 filing; automated federal, state, and local payroll tax filings. **Best for:** companies wanting HR, payroll, and IT in one unified system. | $8/employee/mo + mandatory monthly platform base fee | No free tier or self-service free trial; guided sales demo only (startup promos for eligible VC-backed startups) | $1B+ ARR (~$16.8B valuation) |
+| **[Gusto](https://gusto.com/)** | New hire reporting included in payroll; calculates, files, and pays taxes in all 50 states with automatic state registration. **Best for:** SMBs and mid-sized businesses wanting hands-off compliance. | $49/mo base + $6/person/mo (Simple plan) | No free trial on core payroll tiers; occasional trials on specific HR/time-tracking add-ons | $1B+ TTM revenue (~$9.3B valuation) |
+| **[BambooHR](https://bamboohr.com/)** | Onboarding compliance with built-in I-9 and E-Verify workflows (Mitratech); new hire reporting within onboarding/HRIS. **Best for:** SMBs and mid-market companies wanting onboarding + HRIS. | $10/employee/mo (Core plan; $250/mo flat rate for ≤25 employees) | No self-service free trial; guided product demo & walkthroughs via sales | ~$270M–$350M+ est. ARR (private) |
+| **[Zenefits](https://www.zenefits.com/)** | HR platform (TriNet Zenefits) with new hire reporting included within payroll and HR compliance workflows. **Best for:** businesses wanting HR and payroll with advisory services. | $8–$10/employee/mo (Essentials, 5-employee min) + $6 PEPM payroll add-on | No self-service free trial or sandbox; guided demo via sales only | $209M acquisition price by TriNet (2022) |
+| **[Greenshades](https://www.greenshades.com/)** | Payroll tax filing with approval-before-filing control; submits federal/state filings and new hire reporting after approval. **Best for:** businesses wanting approval control over tax funds. | ~$100–$500/mo est. baseline (quote-based by employee count & modules) | No free tier or self-service free trial; personalized live demo upon request | ~$27.3M est. ARR (private) |
+| **[OnPay](https://onpay.com/)** | Full-service payroll automating federal, state, and local tax filings, W-2s, 1099s, and new hire reporting. **Best for:** small businesses wanting transparent pricing. | $49/mo base + $6/active person/mo | 30-day free trial (first month free, full access to payroll runs & HR tools) | ~$10M–$50M est. revenue (~$27M est.; ~$250M–$500M est. valuation) |
+| **[WorkBright](https://workbright.com/)** | Paperless, mobile-first I-9 compliance and pre-boarding checklists alongside new hire reporting. **Best for:** high-volume, remote, or seasonal workforces. | ~$9.50/user/mo (Smart I-9 Starter; ~$158–$192+/mo minimum) | Up to 60-day risk-free trial on select packages (activated via sales/demo) | ~$2.5M total funding (early-stage private; revenue undisclosed) |
 
 ## Open-Source GitHub Projects
 
